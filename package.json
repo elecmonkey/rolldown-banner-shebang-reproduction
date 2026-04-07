@@ -1,0 +1,12 @@
+{
+  "name": "rolldown-banner-shebang-reproduction",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:no-banner": "rolldown -c rolldown.no-banner.config.mjs",
+    "build:with-banner": "rolldown -c rolldown.with-banner.config.mjs"
+  },
+  "devDependencies": {
+    "rolldown": "1.0.0-rc.13"
+  }
+}
